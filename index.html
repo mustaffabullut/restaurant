@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Bulut Restorant - Eşsiz lezzetler, ızgara çeşitleri, harika kahvaltı menüleri ve nefis tatlılar ile İstanbul'un en özel yemek deneyimi." />
+  <meta name="keywords"
+    content="restoran, istanbul restoran, ızgara, kahvaltı mekanları, et restoranı, lezzetli yemek, akşam yemeği mekanları" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Bulut Restorant | Eşsiz Lezzetler Kusursuz Deneyim" />
+  <meta property="og:description"
+    content="Özenle hazırlanan menümüzle sizi lezzet dolu bir yolculuğa davet ediyoruz. Rezervasyon için hemen iletişime geçin." />
+  <meta property="og:type" content="website" />
+  <title>Bulut Restorant | Eşsiz Lezzetler Kusursuz Deneyim</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon"><i class="fas fa-utensils"></i></span>
+        <div class="logo-text">
+          <span class="logo-primary">BULUT</span>
+          <span class="logo-secondary">RESTORANT</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">Hakkımızda</a></li>
+        <li><a href="#practice">Lezzetlerimiz</a></li>
+        <li><a href="#why-us">Neden Biz</a></li>
+        <li><a href="#blog">Galeri</a></li>
+        <li><a href="#contact" class="nav-cta">Rezervasyon Yap</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menüyü aç">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-bg" style="background-image: url('hero_rest.png');"></div>
+    <div class="container hero-content">
+      <div class="hero-badge reveal">
+        <i class="fas fa-star"></i>
+        <span>Gastronomi Şöleni</span>
+      </div>
+      <h1 class="hero-title reveal">
+        Eşsiz Lezzetler,<br />
+        <span class="gold-text">Kusursuz Deneyim</span>
+      </h1>
+      <p class="hero-subtitle reveal">
+        Taze malzemeler ve usta şeflerimizin dokunuşuyla hazırlanan menümüzle sizi İstanbul'un kalbinde lezzet dolu bir
+        yolculuğa davet ediyoruz.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#practice" class="btn btn-gold">
+          <i class="fas fa-book-open"></i> Menüyü İnceleyin
+        </a>
+        <a href="https://wa.me/902121234567?text=Merhaba,%20rezervasyon%20yapmak%20istiyorum"
+          class="btn btn-outline-white" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i> WhatsApp Rezervasyon
+        </a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat-item">
+          <span class="stat-num">50+</span>
+          <span class="stat-label">Özel Lezzet</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Misafir Memnuniyeti</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">15+</span>
+          <span class="stat-label">Yıllık Ustalık</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span></span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about section" id="about">
+    <div class="container about-grid">
+      <div class="about-image-wrap reveal-left">
+        <div class="about-image-frame">
+          <img src="chef_about.png" alt="Bulut Restorant - Baş Aşçı" class="about-img" />
+          <div class="about-badge">
+            <i class="fas fa-award"></i>
+            <span>Ödüllü<br />Şefler İş Başında</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-content reveal-right">
+        <div class="section-label">Hakkımızda</div>
+        <h2 class="section-title">Lezzetin Sanata<br /><span class="gold-text">Dönüştüğü Yer</span></h2>
+        <p class="about-text">
+          Yıllardır İstanbul'un nezih semtlerinde misafirlerini ağırlayan Bulut Restorant, geleneksel Türk mutfağının
+          inceliklerini modern bir sunumla sofralarınıza taşıyor. En taze malzemeler özenle seçiliyor ve şeflerimizin
+          maharetli ellerinde hayat buluyor.
+        </p>
+        <p class="about-text about-text--secondary">
+          Amacımız sadece yemek yedirmek değil, unutulmaz anılarınıza değer katacak bir atmosfer ve lezzet deneyimi
+          sunmaktır. Özel günlerinizde, iş toplantılarınızda veya dost meclislerinizde her zaman yanınızdayız.
+        </p>
+        <div class="about-highlights">
+          <div class="highlight-item">
+            <i class="fas fa-leaf"></i>
+            <div>
+              <strong>Taze Malzemeler</strong>
+              <span>Günlük ve doğal ürün seçimi</span>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <i class="fas fa-fire-burner"></i>
+            <div>
+              <strong>Usta Şefler</strong>
+              <span>Yılların deneyimi ve ustalığı</span>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <i class="fas fa-wine-glass"></i>
+            <div>
+              <strong>Zengin İçecek Menüsü</strong>
+              <span>Özel kokteyller ve şaraplar</span>
+            </div>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn-navy">
+          Masanızı Ayırtın <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRACTICE AREAS (LEZZETLERİMİZ) ===== -->
+  <section class="practice section" id="practice">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Menümüz</div>
+        <h2 class="section-title">Öne Çıkan <span class="gold-text">Lezzetlerimiz</span></h2>
+        <p class="section-desc">Her damağa hitap eden özenle hazırlanmış menümüzden sizin için seçtiğimiz eşsiz
+          lezzetler.</p>
+      </div>
+      <div class="practice-grid">
+        <div class="practice-card reveal" data-delay="0">
+          <!-- practice icons updated to relevant fa icons -->
+          <div class="practice-icon"><i class="fas fa-drumstick-bite"></i></div>
+          <h3>Izgara Çeşitleri</h3>
+          <p>Kömür ateşinde nar gibi kızarmış, özel marinasyon ile hazırlanmış ve lokum kıvamında et, tavuk
+            seçeneklerimiz.</p>
+          <a href="#contact" class="practice-link">Rezervasyon <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="practice-card reveal" data-delay="100">
+          <div class="practice-icon"><i class="fas fa-mug-hot"></i></div>
+          <h3>Yöresel Kahvaltı</h3>
+          <p>Taptaze pideler, yöresel peynirler, doğal reçeller ve sınırsız çay ile güne muhteşem bir başlangıç yapın.
+          </p>
+          <a href="#contact" class="practice-link">Rezervasyon <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="practice-card reveal" data-delay="200">
+          <div class="practice-icon"><i class="fas fa-ice-cream"></i></div>
+          <h3>Nefis Tatlılar</h3>
+          <p>Yemeğin ardından damağınızda iz bırakacak fırın sütlaç, ev yapımı tiramisu ve dondurmalı irmik helvası.</p>
+          <a href="#contact" class="practice-link">Rezervasyon <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="practice-card reveal" data-delay="300">
+          <div class="practice-icon"><i class="fas fa-carrot"></i></div>
+          <h3>Mevsim Salataları</h3>
+          <p>Doğrudan bahçeden sofranıza gelen taze yeşilliklerle hazırlanmış, hafif ve sağlıklı salata alternatifleri.
+          </p>
+          <a href="#contact" class="practice-link">Rezervasyon <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="practice-card reveal" data-delay="400">
+          <div class="practice-icon"><i class="fas fa-bowl-food"></i></div>
+          <h3>Ara Sıcaklar ve Mezeler</h3>
+          <p>Ana yemek öncesi iştahınızı açacak efsanevi mezeler, paçanga böreği ve taze hazırlanmış kalamar tava.</p>
+          <a href="#contact" class="practice-link">Rezervasyon <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="practice-card reveal" data-delay="500">
+          <div class="practice-icon"><i class="fas fa-wine-bottle"></i></div>
+          <h3>İçecek Menüsü</h3>
+          <p>El yapımı limonatalarımız, taze sıkılmış meyve suları ve zengin alkollü/alkolsüz kokteyl çeşitlerimiz.</p>
+          <a href="#contact" class="practice-link">Rezervasyon <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY US ===== -->
+  <section class="why-us section" id="why-us">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Farkımız</div>
+        <h2 class="section-title">Neden <span class="gold-text">Bizi Tercih</span> Etmelisiniz?</h2>
+        <p class="section-desc">Size en iyi hizmeti sunmak için kaliteden asla ödün vermiyoruz.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal" data-delay="0">
+          <div class="why-number">01</div>
+          <div class="why-icon"><i class="fas fa-pepper-hot"></i></div>
+          <h3>En Taze Malzemeler</h3>
+          <p>Mutfakta kullandığımız her ürünü mevsiminde ve en taze olduğu dönemde özenle seçiyoruz. Doğallık bizim
+            işimiz.</p>
+        </div>
+        <div class="why-card reveal" data-delay="100">
+          <div class="why-number">02</div>
+          <div class="why-icon"><i class="fas fa-hat-chef"></i></div>
+          <h3>Gerçek Ustalık</h3>
+          <p>Şeflerimiz tariflerini hem geleneksel lezzet anlayışıyla harmanlıyor hem de modern sunum teknikleriyle
+            taçlandırıyor.</p>
+        </div>
+        <div class="why-card reveal" data-delay="200">
+          <div class="why-icon"><i class="fas fa-soap"></i></div>
+          <div class="why-number">03</div>
+          <h3>Üstün Hijyen</h3>
+          <p>Restoranımızın her köşesinde ve en önemlisi mutfağımızda uluslararası standartlarda hijyen kuralları
+            uygulanmaktadır.</p>
+        </div>
+        <div class="why-card reveal" data-delay="300">
+          <div class="why-number">04</div>
+          <div class="why-icon"><i class="fas fa-music"></i></div>
+          <h3>Eşsiz Atmosfer</h3>
+          <p>Zarif dekorasyonumuz ve ruhunuza hitap eden arka plan müziklerimizle yemeğin ötesinde bir deneyim yaşayın.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BLOG -> GALLERY ===== -->
+  <section class="blog section" id="blog">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Görsel Şölen</div>
+        <h2 class="section-title">Lezzet <span class="gold-text">Galerimiz</span></h2>
+        <p class="section-desc">Mutfağımızdan çıkan görsel harikaları yakından inceleyin.</p>
+      </div>
+      <div class="blog-grid">
+        <div class="blog-card reveal" data-delay="0">
+          <div class="blog-image">
+            <div class="gallery-img" style="background-image: url('grill_dish.png');"></div>
+            <div class="blog-category">İmza Lezzetler</div>
+          </div>
+          <div class="blog-content">
+            <h3>Özel Marinasyonlu Izgaralar</h3>
+            <p>Ateşin eti mühürlerken ortaya çıkardığı inanılmaz lezzet bütünlüğü. Izgara menümüzle tanışın.</p>
+            <a href="#contact" class="blog-read-more">Hemen Ayırt <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="blog-card reveal" data-delay="150">
+          <div class="blog-image">
+            <div class="gallery-img" style="background-image: url('breakfast_dish.png');"></div>
+            <div class="blog-category">Kahvaltı</div>
+          </div>
+          <div class="blog-content">
+            <h3>Sınırsız Yöresel Serpme Kahvaltı</h3>
+            <p>Hafta sonu keyfinizi taçlandıracak, ailenizle unutulmaz saatler geçireceğiniz eşsiz serpme kahvaltımız.
+            </p>
+            <a href="#contact" class="blog-read-more">Hemen Ayırt <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="blog-card reveal" data-delay="300">
+          <div class="blog-image">
+            <div class="gallery-img" style="background-image: url('dessert_dish.png');"></div>
+            <div class="blog-category">Tatlılar</div>
+          </div>
+          <div class="blog-content">
+            <h3>Tatlı Krizine Premium Çözümler</h3>
+            <p>Çikolata, karamel ve taze mevsim meyvelerinin mükemmel uyumuyla ortaya çıkan gurme tatlı çeşitlerimiz.
+            </p>
+            <a href="#contact" class="blog-read-more">Hemen Ayırt <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info reveal-left">
+        <div class="section-label">İletişim</div>
+        <h2 class="section-title">Hemen <span class="gold-text">Rezervasyon</span> Yapın</h2>
+        <p class="contact-desc">Mükemmel bir yemek deneyimi için masanızı önceden ayırtın. Size hizmet vermekten
+          mutluluk duyarız.</p>
+
+        <div class="contact-details">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <strong>Adres</strong>
+              <span>Bağdat Caddesi No:127<br />Kadıköy / İstanbul, 34744</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+            <div>
+              <strong>Telefon</strong>
+              <span><a href="tel:+902121234567">+90 (212) 123 45 67</a></span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <strong>E-posta</strong>
+              <span><a href="mailto:rezervasyon@bulutrestorant.com">rezervasyon@bulutrestorant.com</a></span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="far fa-clock"></i></div>
+            <div>
+              <strong>Açılış Saatleri</strong>
+              <span>Hafta İçi: 09:00 – 23:30<br />Hafta Sonu: 08:30 – 00:30</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Map placeholder -->
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1505.7876!2d29.0621!3d40.9782!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDU4JzQxLjYiTiAyOcKwMDMnNDMuNiJF!5e0!3m2!1str!2str!4v1000000000000"
+            width="100%" height="250" style="border:0; border-radius: 12px;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" title="Bulut Restorant Konumu">
+          </iframe>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap reveal-right">
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Ad Soyad *</label>
+            <input type="text" id="name" name="name" placeholder="Adınızı ve soyadınızı girin" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">E-posta</label>
+              <input type="email" id="email" name="email" placeholder="ornek@email.com" />
+            </div>
+            <div class="form-group">
+              <label for="phone">Telefon *</label>
+              <input type="tel" id="phone" name="phone" placeholder="+90 (___) ___ __ __" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Etkinlik / Konu</label>
+            <select id="subject" name="subject">
+              <option value="">Lütfen seçin</option>
+              <option>Akşam Yemeği Rezervasyonu</option>
+              <option>Kahvaltı Rezervasyonu</option>
+              <option>Doğum Günü & Özel Kutlama</option>
+              <option>İş Yemeği & Toplantı</option>
+              <option>Diğer</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Özel Notunuz</label>
+            <textarea id="message" name="message" rows="5"
+              placeholder="Kişi sayısı, saat ve varsa özel isteklerinizi yazabilirsiniz..."></textarea>
+          </div>
+          <div class="form-check">
+            <input type="checkbox" id="consent" required />
+            <label for="consent">Kişisel verilerimin işlenmesine onay veriyorum.</label>
+          </div>
+          <button type="submit" class="btn btn-gold btn-full">
+            <i class="fas fa-paper-plane"></i> Rezervasyon İsteği Gönder
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i>
+            <p>İsteğiniz başarıyla alındı! En kısa sürede teyit için size ulaşacağız.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="footer-logo">
+            <i class="fas fa-utensils"></i>
+            <div>
+              <span class="logo-primary">BULUT</span>
+              <span class="logo-secondary">RESTORANT</span>
+            </div>
+          </a>
+          <p class="footer-tagline">This site can be customized for you. Kusursuz bir lezzet deneyimi için kapılarımız
+            her zaman açık.</p>
+
+          <div class="social-links">
+            <a href="#" aria-label="TripAdvisor" class="social-link"><i class="fab fa-tripadvisor"></i></a>
+            <a href="#" aria-label="Instagram" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://wa.me/902121234567?text=Merhaba,%20rezervasyon%20yapmak%20istiyorum" aria-label="WhatsApp"
+              class="social-link social-link--wa" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <h4>Hızlı Bağlantılar</h4>
+          <ul>
+            <li><a href="#about">Hakkımızda</a></li>
+            <li><a href="#practice">Lezzetlerimiz</a></li>
+            <li><a href="#why-us">Neden Biz</a></li>
+            <li><a href="#blog">Galeri</a></li>
+            <li><a href="#contact">İletişim</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Lezzetlerimiz</h4>
+          <ul>
+            <li><a href="#practice">Izgaralar</a></li>
+            <li><a href="#practice">Serpme Kahvaltı</a></li>
+            <li><a href="#practice">Tatlı Çeşitleri</a></li>
+            <li><a href="#practice">Mezeler</a></li>
+            <li><a href="#practice">Ara Sıcaklar</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>İletişim</h4>
+          <p><i class="fas fa-map-marker-alt"></i> Bağdat Caddesi No:127, Kadıköy / İstanbul</p>
+          <p><i class="fas fa-phone-alt"></i> <a href="tel:+902121234567">+90 (212) 123 45 67</a></p>
+          <p><i class="fas fa-envelope"></i> <a
+              href="mailto:rezervasyon@bulutrestorant.com">rezervasyon@bulutrestorant.com</a></p>
+          <a href="https://wa.me/902121234567?text=Merhaba,%20rezervasyon%20yapmak%20istiyorum" class="whatsapp-btn"
+            target="_blank" rel="noopener">
+            <i class="fab fa-whatsapp"></i> WhatsApp'tan İletişime Geçin
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 Bulut Restorant. Tüm hakları saklıdır.</p>
+        <div class="footer-legal-links">
+          <a href="#">Gizlilik Politikası</a>
+          <a href="#">Rezervasyon Koşulları</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/902121234567?text=Merhaba,%20rezervasyon%20yapmak%20istiyorum" class="whatsapp-float"
+    target="_blank" rel="noopener" aria-label="WhatsApp ile iletişim">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Sayfanın başına git">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
